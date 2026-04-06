@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment variables (credentials)
+.env
+*.env
+
+# Browser session / cookie files (sensitive)
+.claude/linkedin_session.json
+.claude/facebook_session.json
+.claude/decrypted_cookies.json
+.claude/chrome_cookies.db
+.claude/*.db
+
+# Generated runtime logs (keep examples but exclude daily generated ones)
+# Uncomment below to exclude all generated logs:
+# Audit_Logs/
+# CEO_Briefings/
+# Error_Logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
